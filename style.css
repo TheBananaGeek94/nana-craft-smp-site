@@ -29,6 +29,7 @@ h1, h2, h3, p { margin: 0; }
 h1, h2, .slab { font-family: "Roboto Slab", serif; font-weight: 700; line-height: 1.2; }
 
 .pixel { font-family: "Pixelify Sans", monospace; font-weight: 700; }
+.tile .pixel, .stat .pixel, .step, .rules .pixel, .eyebrow { font-family: "Roboto Slab", serif; font-weight: 700; font-variant-numeric: lining-nums tabular-nums; }
 
 .wrap { max-width: 1080px; margin: 0 auto; padding: 72px 32px; }
 
@@ -114,7 +115,7 @@ details { break-inside: avoid; margin: 0 0 12px; background: #ffffff; }
 summary { list-style: none; cursor: pointer; min-height: 56px; padding: 12px 20px; display: flex; align-items: center; gap: 16px; font-size: 17px; font-weight: 700; color: var(--navy); }
 summary::-webkit-details-marker { display: none; }
 summary span:first-child { flex: 1 1 auto; min-width: 0; }
-summary .count { font-family: "Pixelify Sans", monospace; font-size: 20px; color: var(--wood); }
+summary .count { font-family: "Roboto Slab", serif; font-weight: 700; font-variant-numeric: lining-nums tabular-nums; font-size: 20px; color: var(--wood); }
 summary::after { content: "+"; font-family: "Pixelify Sans", monospace; font-size: 24px; line-height: 1; width: 20px; text-align: center; }
 details[open] summary::after { content: "-"; }
 summary:hover { background: #fbf8f5; }
