@@ -96,6 +96,7 @@ h3 { font-size: 22px; color: var(--navy); }
 
 .foot { border-top: 1px solid var(--navy-line); color: var(--mist); font-size: 13px; }
 .foot .wrap { padding: 28px 32px 48px; display: flex; flex-direction: column; gap: 6px; }
+.foot a { color: var(--yellow); }
 
 .banner-wrap { background: var(--navy); border-bottom: 4px solid var(--yellow); }
 .banner { display: block; margin: 0 auto; width: auto; max-width: 100%; height: auto; max-height: 440px; image-rendering: pixelated; }
